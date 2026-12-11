@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Pashmina Studio | GI-Certified Pure Kashmiri Pashmina</title>
+<meta name="description" content="Authentic GI-certified Kashmiri pashmina from 200-year-old artisan houses. Pure Changthangi fiber, artisan traceability, and India's first Exchange Program.">
+<meta name="theme-color" content="#F5EFE4">
+<script>
+  /* Progressive enhancement: hidden/animated states only apply once we know motion is wanted.
+     If the animation libraries fail to load, the timeout restores the static page. */
+  (function (d) {
+    var r = d.documentElement;
+    r.classList.add('js');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      r.classList.add('motion', 'is-loading');
+      setTimeout(function () { if (!window.__psReady) r.classList.remove('motion', 'is-loading'); }, 5000);
+    }
+  })(document);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/logo-256.jpg">
+<meta property="og:image" content="images/logo.jpg">
+<link rel="preload" as="image" href="images/logo.jpg" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- PRELOADER -->
+<div class="preloader" aria-hidden="true">
+  <div class="pl-inner">
+    <div class="pl-emblem">
+      <svg class="pl-mono" viewBox="0 0 100 100">
+        <circle class="draw" cx="50" cy="50" r="49" pathLength="1"/>
+        <circle class="draw" cx="50" cy="50" r="45" pathLength="1"/>
+      </svg>
+      <div class="seal pl-seal"><img src="images/logo.jpg" alt=""></div>
+    </div>
+    <div class="pl-word">The Pashmina Studio</div>
+  </div>
+  <div class="pl-count"><span>0</span></div>
+</div>
+
+<!-- CUSTOM CURSOR (fine pointers only) -->
+<div class="cursor" aria-hidden="true">
+  <div class="cursor-ring"></div>
+  <div class="cursor-dot"></div>
+</div>
+
+<!-- NAVBAR -->
+<header class="nav" id="nav">
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#collection" class="link-u">Collections</a>
+    <a href="#heritage" class="link-u">Heritage</a>
+    <a href="#exchange" class="link-u">Exchange</a>
+    <a href="#gi" class="link-u">GI Certified</a>
+  </nav>
+  <a href="#top" class="nav-brand" aria-label="The Pashmina Studio, back to top">
+    <span class="seal nav-seal"><img src="images/logo-256.jpg" alt="" width="256" height="256"></span>
+    <span>The Pashmina Studio</span>
+  </a>
+  <div class="nav-actions">
+    <a href="#collection" class="btn btn-solid btn-sm magnetic nav-cta">
+      <span class="btn-label" data-text="Shop Now"><span>Shop Now</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-links" aria-label="Mobile">
+    <a href="#collection"><i>01</i><span>Collections</span></a>
+    <a href="#heritage"><i>02</i><span>Heritage</span></a>
+    <a href="#exchange"><i>03</i><span>Exchange</span></a>
+    <a href="#gi"><i>04</i><span>GI Certified</span></a>
+  </nav>
+  <div class="menu-foot">
+    <a href="#">Instagram</a>
+    <a href="#">WhatsApp</a>
+    <a href="#">Email</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow hero-eyebrow">Kashmir &nbsp;&#10022;&nbsp; Government GI Certified</span>
+      <h1 class="hero-title" aria-label="The Pashmina Studio">
+        <span class="hero-line" aria-hidden="true">The Pashmina</span>
+        <span class="hero-line hero-line--2" aria-hidden="true">Studio</span>
+      </h1>
+      <p class="hero-tagline">Crafted by 200 Year Old Artisan Houses</p>
+      <p class="hero-desc">GI-certified pure Kashmiri pashmina with provenance you can verify.</p>
+      <div class="hero-ctas">
+        <a href="#collection" class="btn btn-solid magnetic">
+          <span class="btn-label" data-text="Explore Collection"><span>Explore Collection</span></span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#heritage" class="btn btn-ghost magnetic">
+          <span class="btn-label" data-text="Our Story"><span>Our Story</span></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-emblem">
+        <svg class="emblem-ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="ringPath" d="M60,60 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs>
+          <circle cx="60" cy="60" r="59.6" class="ring-line"/>
+          <circle cx="60" cy="60" r="50.4" class="ring-line ring-line--dash"/>
+          <g class="badge-spin">
+            <text class="badge-text"><textPath href="#ringPath" textLength="342">GI Certified &#10022; Pure Changthangi &#10022; Handwoven in Kashmir &#10022;</textPath></text>
+          </g>
+        </svg>
+        <div class="seal hero-seal">
+          <img src="images/logo.jpg" alt="The Pashmina Studio emblem: a Kashmiri artisan weaving at a handloom, crafted by 200 year old artisan houses" width="1264" height="1264" fetchpriority="high">
+        </div>
+      </div>
+      <span class="hero-caption">Government GI Certified</span>
+    </div>
+  </div>
+
+  <div class="hero-scroll"><span>Scroll</span><i></i></div>
+</section>
+
+<!-- TRUST MARQUEE -->
+<div class="marquee" aria-label="GI Certified, Pure Changthangi Fiber, Handwoven in Kashmir, 200 Year Heritage, Exchange Program, Worldwide Delivery">
+  <div class="marquee-track" aria-hidden="true">
+    <div class="marquee-group">
+      <span>GI Certified</span><span class="dot">&#10022;</span>
+      <span>Pure Changthangi Fiber</span><span class="dot">&#10022;</span>
+      <span>Handwoven in Kashmir</span><span class="dot">&#10022;</span>
+      <span>200 Year Heritage</span><span class="dot">&#10022;</span>
+      <span>Exchange Program</span><span class="dot">&#10022;</span>
+      <span>Worldwide Delivery</span><span class="dot">&#10022;</span>
+    </div>
+    <div class="marquee-group">
+      <span>GI Certified</span><span class="dot">&#10022;</span>
+      <span>Pure Changthangi Fiber</span><span class="dot">&#10022;</span>
+      <span>Handwoven in Kashmir</span><span class="dot">&#10022;</span>
+      <span>200 Year Heritage</span><span class="dot">&#10022;</span>
+      <span>Exchange Program</span><span class="dot">&#10022;</span>
+      <span>Worldwide Delivery</span><span class="dot">&#10022;</span>
+    </div>
+  </div>
+</div>
+
+<!-- HERITAGE / STATS -->
+<section class="section heritage" id="heritage">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow"><i>01</i> Heritage</span>
+      <span class="hairline" data-line></span>
+    </div>
+
+    <div class="heritage-grid">
+      <div class="stat-hero">
+        <span class="stat-big"><span class="counter" data-target="200">200</span></span>
+        <span class="stat-cap" data-reveal>Years of Artisan Heritage</span>
+      </div>
+      <div class="heritage-copy">
+        <p class="heritage-lede" data-split="words">Pure Changthangi fiber, artisan traceability, and India&rsquo;s first <em>Exchange Program.</em></p>
+        <a href="#collection" class="link-arrow" data-reveal>Discover the collection <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-item" data-reveal>
+        <span class="stat-num"><span class="counter" data-target="100" data-suffix="%">100%</span></span>
+        <span class="stat-label">Pure Changthangi Fiber</span>
+      </div>
+      <div class="stat-item" data-reveal>
+        <span class="stat-num"><span class="counter" data-target="70" data-suffix="%">70%</span></span>
+        <span class="stat-label">Exchange Credit Value</span>
+      </div>
+      <div class="stat-item" data-reveal>
+        <span class="stat-num">GI</span>
+        <span class="stat-label">Government GI Certified</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION (horizontal scroll on desktop) -->
+<section class="collection" id="collection">
+  <div class="collection-track">
+    <div class="collection-intro">
+      <span class="eyebrow"><i>02</i> The Collection</span>
+      <h2 class="section-title" data-split="words">Three Tiers of <em>Luxury</em></h2>
+      <p>From a first stole to an heirloom worked by hand over months &mdash; each piece GI-verified.</p>
+      <div class="collection-meta">
+        <div class="collection-progress"><span></span></div>
+        <span class="collection-hint">Scroll to explore</span>
+      </div>
+    </div>
+
+    <!-- To use photos, replace each .card-media div with:
+         <img class="card-media" src="images/stole.jpg" alt="Pure pashmina stole"> -->
+    <article class="card">
+      <div class="card-frame">
+        <div class="card-zoom"><div class="card-media weave weave--stole"></div></div>
+        <span class="card-index">I</span>
+        <span class="frame-label">Stole photo</span>
+      </div>
+      <div class="card-body">
+        <div class="card-row"><span class="card-tier">Entry</span></div>
+        <h3 class="card-name">Pure Pashmina Stoles</h3>
+        <p class="card-desc">Your first step into authentic pashmina. Lightweight, versatile, and perfect for every season.</p>
+        <div class="card-price"><span class="price">&#8377;30,000</span><span class="price-note">onwards</span></div>
+      </div>
+    </article>
+
+    <article class="card card--arch card--featured">
+      <div class="card-frame">
+        <div class="card-zoom"><div class="card-media weave weave--shawl"></div></div>
+        <span class="card-index">II</span>
+        <span class="frame-label">Shawl photo</span>
+      </div>
+      <div class="card-body">
+        <div class="card-row"><span class="card-tier">Signature</span><span class="card-badge">Most Popular</span></div>
+        <h3 class="card-name">GI-Tagged Shawls</h3>
+        <p class="card-desc">Pure pashmina with full GI certification, artisan traceability, and Exchange Program eligibility.</p>
+        <div class="card-price"><span class="price">&#8377;1,00,000</span><span class="price-note">onwards</span></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-frame">
+        <div class="card-zoom"><div class="card-media weave weave--heirloom"></div></div>
+        <span class="card-index">III</span>
+        <span class="frame-label">Embroidered photo</span>
+      </div>
+      <div class="card-body">
+        <div class="card-row"><span class="card-tier">Heirloom</span></div>
+        <h3 class="card-name">Sozni &amp; Jamavar</h3>
+        <p class="card-desc">Hand-embroidered masterpieces. Months of work per piece. Museum-grade craftsmanship.</p>
+        <div class="card-price"><span class="price">&#8377;2,00,000</span><span class="price-note">onwards</span></div>
+      </div>
+    </article>
+
+    <div class="collection-end">
+      <p>Every piece arrives with its <em>GI label</em> and a QR code you can verify.</p>
+      <a href="#gi" class="btn btn-ghost magnetic">
+        <span class="btn-label" data-text="Verify Provenance"><span>Verify Provenance</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- EXCHANGE PROGRAM -->
+<section class="section exchange on-dark" id="exchange">
+  <div class="container exchange-grid">
+    <div class="exchange-intro">
+      <span class="eyebrow"><i>03</i> First of its kind</span>
+      <h2 class="section-title" data-split="words">The Exchange <em>Program</em></h2>
+      <div class="exchange-figure" aria-hidden="true">70<sup>%</sup></div>
+      <p class="exchange-desc" data-reveal>Wear your pashmina for 6 months. Return it in good condition and receive 70% of your purchase value as store credit. A rotating luxury wardrobe.</p>
+      <a href="#" class="btn btn-light magnetic" data-reveal>
+        <span class="btn-label" data-text="Learn More"><span>Learn More</span></span>
+      </a>
+    </div>
+
+    <div class="steps">
+      <span class="steps-line" aria-hidden="true"><span></span></span>
+      <ol class="steps-list">
+      <li class="step">
+        <div class="step-num">1</div>
+        <div><h3>Purchase your pashmina</h3><p>Choose from our GI-certified collection</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num">2</div>
+        <div><h3>Wear and cherish it</h3><p>Enjoy your piece for up to 6 months</p></div>
+      </li>
+      <li class="step">
+        <div class="step-num">3</div>
+        <div><h3>Return in good condition</h3><p>We inspect and approve the return</p></div>
+      </li>
+      <li class="step step--final">
+        <div class="step-num">4</div>
+        <div><h3>Receive <em>70%</em> store credit</h3><p>Redeem on your next piece within 12 months</p></div>
+      </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- GI CERTIFICATION -->
+<section class="section gi" id="gi">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow"><i>04</i> Authenticity Guaranteed</span>
+      <span class="hairline" data-line></span>
+    </div>
+    <div class="gi-head">
+      <h2 class="section-title" data-split="words">GI-Certified <em>Provenance</em></h2>
+      <p class="gi-desc" data-reveal>Every piece tested and certified by the Pashmina Testing and Quality Certification Centre, Srinagar. Government-issued GI label, craft council certificate, and verifiable QR code.</p>
+    </div>
+
+    <div class="trust-grid">
+      <div class="trust-item" data-reveal>
+        <span class="trust-num">i.</span>
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="draw" pathLength="1" d="M9 12l2 2 4-4"/><circle class="draw" pathLength="1" cx="12" cy="12" r="10"/></svg>
+        </div>
+        <h4>GI Tag Verified</h4>
+        <p>Government GI certified<br>Kashmir Pashmina</p>
+      </div>
+      <div class="trust-item" data-reveal>
+        <span class="trust-num">ii.</span>
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect class="draw" pathLength="1" x="3" y="3" width="18" height="18" rx="2"/><path class="draw" pathLength="1" d="M3 9h18M9 3v18"/></svg>
+        </div>
+        <h4>QR Traceability</h4>
+        <p>Scan to verify origin,<br>artisan and certification</p>
+      </div>
+      <div class="trust-item" data-reveal>
+        <span class="trust-num">iii.</span>
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="draw" pathLength="1" d="M12 2L2 7l10 5 10-5-10-5z"/><path class="draw" pathLength="1" d="M2 17l10 5 10-5"/><path class="draw" pathLength="1" d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h4>Pure Fiber</h4>
+        <p>100% Changthangi goat<br>pashmina, no blends</p>
+      </div>
+      <div class="trust-item" data-reveal>
+        <span class="trust-num">iv.</span>
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="draw" pathLength="1" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle class="draw" pathLength="1" cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h4>Artisan Identity</h4>
+        <p>Know the craftsperson<br>behind your piece</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta on-dark">
+  <div class="container cta-inner">
+    <div class="seal cta-seal" aria-hidden="true"><img src="images/logo-256.jpg" alt="" width="256" height="256" loading="lazy"></div>
+    <h2 class="section-title" data-split="words">Begin Your Pashmina <em>Journey</em></h2>
+    <p class="cta-sub" data-reveal>Early access to new pieces, artisan stories, and exclusive exchange offers.</p>
+    <form class="cta-form" data-reveal>
+      <label class="sr-only" for="ctaEmail">Email address</label>
+      <input id="ctaEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+      <button type="submit" class="btn btn-gold btn-sm magnetic">
+        <span class="btn-label" data-text="Join"><span>Join</span></span>
+      </button>
+    </form>
+    <p class="cta-success" role="status" hidden>Thank you &mdash; you&rsquo;re on the list. Welcome to the Studio.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer on-dark">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">The Pashmina Studio</div>
+        <div class="footer-url">thepashminastudio.com</div>
+      </div>
+      <nav class="footer-links" aria-label="Social">
+        <a href="#" class="link-u">Instagram</a>
+        <a href="#" class="link-u">WhatsApp</a>
+        <a href="#" class="link-u">Email</a>
+      </nav>
+    </div>
+    <div class="footer-sign">
+      <span class="footer-rule" data-line></span>
+      <span class="seal footer-seal" aria-hidden="true"><img src="images/logo-256.jpg" alt="" width="256" height="256" loading="lazy"></span>
+      <span class="footer-rule footer-rule--r" data-line></span>
+    </div>
+    <p class="footer-tagline">Crafted by 200 Year Old Artisan Houses</p>
+    <div class="footer-bottom">
+      <span>&copy; 2026 The Pashmina Studio</span>
+      <span>Handwoven in Kashmir</span>
+      <a href="#top" class="link-u">Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
