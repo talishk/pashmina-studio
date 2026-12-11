@@ -1,0 +1,5 @@
+# PHPUnit (Kernel/Functional) inside DDEV. Local throwaway DB, no secrets.
+web_environment:
+  - SIMPLETEST_DB=mysql://db:db@db/db
+  - SIMPLETEST_BASE_URL=http://web
+  - BROWSERTEST_OUTPUT_DIRECTORY=/var/www/html/web/sites/simpletest/browser_output

@@ -111,6 +111,7 @@
     },
     "require-dev": {
         "drupal/coder": "^9.0",
+        "drupal/core-dev": "^11",
         "mglaman/phpstan-drupal": "^2.5",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-deprecation-rules": "^2.0"

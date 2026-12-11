@@ -15,6 +15,14 @@ ddev drush uli            # one-time admin login link
 
 Site: https://pashmina.ddev.site · Mail: https://pashmina.ddev.site:8026
 
+## Quality checks
+
+```bash
+ddev exec vendor/bin/phpunit                         # Kernel tests (custom modules)
+ddev exec vendor/bin/phpcs                           # Drupal + DrupalPractice
+ddev exec vendor/bin/phpstan analyse --memory-limit=1G
+```
+
 ## Config workflow
 
 Exported config in `config/sync` is the source of truth.
