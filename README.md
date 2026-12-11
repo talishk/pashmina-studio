@@ -9,6 +9,7 @@ Architecture decisions live in [`docs/adr/`](docs/adr/).
 ddev start
 ddev composer install
 ddev drush site:install minimal --existing-config -y
+ddev drush deploy:hook -y    # store + collection tiers (content, not config)
 ddev drush uli            # one-time admin login link
 ```
 
@@ -33,7 +34,8 @@ active only inside DDEV (see `web/sites/default/settings.php`).
 |---|---|
 | `config/sync` | Exported Drupal config |
 | `config/splits/local` | DDEV-only config split |
-| `web/modules/custom` | Custom modules (exchange, store credit, provenance) |
+| `web/modules/custom/pashmina_site` | Home page route; deploy hooks (store, tiers) |
+| `web/modules/custom/pashmina_catalog` | Pieces, provenance pages (`/p/{code}`), QR codes, sale lifecycle |
 | `web/themes/custom` | Custom theme (ported from the prototype) |
 | `design/prototype` | Phase 1 static design, reference for the theme port |
 | `docs/adr` | Architecture Decision Records |
