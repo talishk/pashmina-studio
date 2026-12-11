@@ -1,0 +1,21 @@
+uuid: 228145a9-aff1-453b-bdd8-88ec2365d6c7
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_product
+    - text
+_core:
+  default_config_hash: kufZUuvKrALobAT8VitcEeBDPWoNhRH3-5qE71uTkxE
+id: commerce_product.body
+field_name: body
+entity_type: commerce_product
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

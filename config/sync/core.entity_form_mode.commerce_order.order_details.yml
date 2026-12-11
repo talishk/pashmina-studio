@@ -1,0 +1,16 @@
+uuid: c91f0111-0714-4092-8828-ec6c531e21f9
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_order
+  enforced:
+    module:
+      - commerce_order
+_core:
+  default_config_hash: pjdsNh9TxWorz9e7-TT0w0u93-TzSxzSeSb5XcCV_Cs
+id: commerce_order.order_details
+label: 'Order details'
+description: null
+targetEntityType: commerce_order
+cache: true

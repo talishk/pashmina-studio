@@ -1,0 +1,11 @@
+uuid: 3add8295-60ad-41bd-899b-a89e78fbd6c7
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_log
+id: commerce_log.token
+label: Token
+description: null
+targetEntityType: commerce_log
+cache: true

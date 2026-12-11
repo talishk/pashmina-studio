@@ -1,0 +1,16 @@
+uuid: 6e8a6bbd-e8de-423c-8a41-f061a8f25f9e
+langcode: en
+status: false
+dependencies: {  }
+id: local
+label: 'Local (DDEV)'
+description: 'Development-only modules and settings. Active only when IS_DDEV_PROJECT is set.'
+weight: 0
+stackable: false
+no_patching: false
+storage: null
+folder: ../config/splits/local
+module: {  }
+theme: {  }
+complete_list: {  }
+partial_list: {  }
