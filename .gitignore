@@ -1,0 +1,26 @@
+# Composer-managed: rebuilt by `ddev composer install`
+/vendor/
+
+# Docroot: only custom code and the shared settings.php are tracked;
+# core, contrib and scaffold files come from Composer.
+/web/*
+!/web/modules/
+/web/modules/*
+!/web/modules/custom/
+!/web/themes/
+/web/themes/*
+!/web/themes/custom/
+!/web/sites/
+/web/sites/*
+!/web/sites/default/
+/web/sites/default/*
+!/web/sites/default/settings.php
+
+# Secrets and local overrides never leave the machine
+.env
+*.local.php
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
