@@ -1,0 +1,26 @@
+uuid: d7aab535-48c0-4e3d-bc28-4002f521df26
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - pashmina
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: pashmina_page_title
+theme: pashmina
+region: content
+weight: -10
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: '<front>'

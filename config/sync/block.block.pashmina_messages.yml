@@ -1,0 +1,22 @@
+uuid: 3922d415-be89-4ead-ab7c-2e92a67ddfbc
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - pashmina
+_core:
+  default_config_hash: BZ5tpW7H8X4PVGRm3MImTIHd2tN0eF7zOtp4SpRYUA0
+id: pashmina_messages
+theme: pashmina
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: bab0ed57-b5be-4aa2-80d0-e51aa5941db5
+langcode: en
+status: true
+dependencies:
+  theme:
+    - pashmina
+_core:
+  default_config_hash: nGE3EoPQQaQCuqTUtZgw0-KIzmrqdKDzdNQf2JyPUt4
+id: pashmina_primary_local_tasks
+theme: pashmina
+region: content
+weight: -20
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: 'Primary tabs'
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: false
+visibility: {  }

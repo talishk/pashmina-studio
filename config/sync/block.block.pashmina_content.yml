@@ -1,0 +1,22 @@
+uuid: 77af31d9-dba9-45c3-9db2-97cdd0a4d11b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - pashmina
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: pashmina_content
+theme: pashmina
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

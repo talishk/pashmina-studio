@@ -40,6 +40,7 @@ module:
   node: 0
   options: 0
   page_cache: 0
+  pashmina_site: 0
   path: 0
   path_alias: 0
   profile: 0
@@ -57,4 +58,5 @@ theme:
   stark: 0
   claro: 0
   olivero: 0
+  pashmina: 0
 profile: minimal
