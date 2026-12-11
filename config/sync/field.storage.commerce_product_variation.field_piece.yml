@@ -1,0 +1,20 @@
+uuid: ba7e04e2-a71f-4772-b0e7-27426f674129
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_product
+    - pashmina_catalog
+id: commerce_product_variation.field_piece
+field_name: field_piece
+entity_type: commerce_product_variation
+type: entity_reference
+settings:
+  target_type: pashmina_piece
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

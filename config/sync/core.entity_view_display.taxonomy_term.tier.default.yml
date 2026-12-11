@@ -1,0 +1,32 @@
+uuid: dc65bede-d998-4cce-bf81-da3fad9e903f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.tier.field_exchange_eligible
+    - taxonomy.vocabulary.tier
+  module:
+    - text
+id: taxonomy_term.tier.default
+targetEntityType: taxonomy_term
+bundle: tier
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_exchange_eligible:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

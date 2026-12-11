@@ -1,0 +1,21 @@
+uuid: 8b4a9172-fb70-4673-b0b7-7652a76362f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_variation_type.pashmina
+    - field.storage.commerce_product_variation.field_piece
+id: commerce_product_variation.pashmina.field_piece
+field_name: field_piece
+entity_type: commerce_product_variation
+bundle: pashmina
+label: Piece
+description: 'The physical piece this listing sells. One listing per piece.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:pashmina_piece'
+  handler_settings: {  }
+field_type: entity_reference

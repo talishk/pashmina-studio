@@ -1,0 +1,19 @@
+uuid: 9f5609d4-0878-4ed1-be7f-d49deae66d16
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_artisan_house
+    - node.type.artisan
+id: node.artisan.field_artisan_house
+field_name: field_artisan_house
+entity_type: node
+bundle: artisan
+label: 'Artisan house'
+description: 'Family workshop / karkhana.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

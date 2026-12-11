@@ -1,0 +1,9 @@
+uuid: ea7653e7-6eaa-4f95-bb85-d1be805de045
+langcode: en
+status: true
+dependencies: {  }
+name: Tier
+vid: tier
+description: 'Collection tier (Entry, Signature, Heirloom). Drives Exchange Program eligibility.'
+weight: 0
+new_revision: false

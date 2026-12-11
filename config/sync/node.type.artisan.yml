@@ -1,0 +1,11 @@
+uuid: e734dce3-7dfa-41b5-bb96-b138ae47a04a
+langcode: en
+status: true
+dependencies: {  }
+name: Artisan
+type: artisan
+description: 'A weaver or embroiderer behind the pieces. Linked from each piece’s provenance page.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

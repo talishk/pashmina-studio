@@ -1,0 +1,19 @@
+uuid: e91fd6b3-15ed-4f5d-971c-0b62b7759002
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_region
+    - node.type.artisan
+id: node.artisan.field_region
+field_name: field_region
+entity_type: node
+bundle: artisan
+label: Region
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

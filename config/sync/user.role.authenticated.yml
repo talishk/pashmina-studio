@@ -8,6 +8,7 @@ dependencies:
     - commerce_payment
     - commerce_product
     - media
+    - pashmina_catalog
     - system
 _core:
   default_config_hash: dJ0L2DNSj5q6XVZAGsuVDpJTh5UeYkIPwKrUOOpr8YI
@@ -22,3 +23,4 @@ permissions:
   - 'view commerce_product'
   - 'view media'
   - 'view own commerce_order'
+  - 'view pashmina pieces'

@@ -1,0 +1,24 @@
+uuid: 990b17ab-c1e3-411d-aaf1-7560efb97550
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_portrait
+    - media.type.image
+    - node.type.artisan
+id: node.artisan.field_portrait
+field_name: field_portrait
+entity_type: node
+bundle: artisan
+label: Portrait
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+field_type: entity_reference

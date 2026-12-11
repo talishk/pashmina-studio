@@ -1,0 +1,13 @@
+uuid: d46d90b3-b065-4825-a5a3-90efa078d48d
+langcode: en
+status: true
+dependencies: {  }
+id: pashmina
+label: Pashmina
+traits: {  }
+locked: false
+description: 'A pashmina design. Each variation is one physical piece.'
+variationTypes:
+  - pashmina
+multipleVariations: true
+injectVariationFields: true

@@ -1,0 +1,24 @@
+uuid: 8b282689-fabc-431d-960b-84fed056ff7e
+langcode: en
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.pashmina
+    - field.storage.commerce_product.field_tier
+    - taxonomy.vocabulary.tier
+id: commerce_product.pashmina.field_tier
+field_name: field_tier
+entity_type: commerce_product
+bundle: pashmina
+label: Tier
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tier: tier
+field_type: entity_reference

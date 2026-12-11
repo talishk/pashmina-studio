@@ -1,18 +1,35 @@
-uuid: 2a4cbffe-52f2-4ff7-a033-1b6b6a8d1770
+uuid: 43ad8bec-c57c-4c50-872a-fd9bcb7e69b1
 langcode: en
 status: true
 dependencies:
   config:
-    - commerce_product.commerce_product_variation_type.default
+    - commerce_product.commerce_product_variation_type.pashmina
+    - field.field.commerce_product_variation.pashmina.field_piece
+    - field.field.commerce_product_variation.pashmina.field_preloved
   module:
     - commerce_price
-_core:
-  default_config_hash: dDLA40Axom_QFA79EWUpe_bWXWE8I_7MijzPkslbVfA
-id: commerce_product_variation.default.default
+id: commerce_product_variation.pashmina.default
 targetEntityType: commerce_product_variation
-bundle: default
+bundle: pashmina
 mode: default
 content:
+  field_piece:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_preloved:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
   list_price:
     type: commerce_list_price
     weight: -1
@@ -35,7 +52,7 @@ content:
     third_party_settings: {  }
   status:
     type: boolean_checkbox
-    weight: 10
+    weight: 90
     region: content
     settings:
       display_label: true

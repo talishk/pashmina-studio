@@ -1,0 +1,10 @@
+uuid: 70389432-4217-4a46-81b9-6b97fc0ebe5e
+langcode: en
+status: true
+dependencies: {  }
+id: pashmina
+label: 'Pashmina piece'
+traits: {  }
+locked: false
+orderItemType: default
+generateTitle: true

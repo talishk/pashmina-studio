@@ -1,0 +1,23 @@
+uuid: e0935064-e442-46c5-af1a-566262d0d9aa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_exchange_eligible
+    - taxonomy.vocabulary.tier
+id: taxonomy_term.tier.field_exchange_eligible
+field_name: field_exchange_eligible
+entity_type: taxonomy_term
+bundle: tier
+label: 'Exchange eligible'
+description: 'Pieces in this tier can be returned for 70% store credit.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

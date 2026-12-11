@@ -1,24 +1,22 @@
-uuid: d116ac27-3a55-49a5-ae76-386d9e7cbd41
+uuid: ee0df12e-8c51-47a6-851c-79311aa43686
 langcode: en
 status: true
 dependencies:
   config:
-    - commerce_product.commerce_product_type.default
+    - commerce_product.commerce_product_type.pashmina
     - field.storage.commerce_product.body
   module:
     - text
-_core:
-  default_config_hash: Q15O67S9oh1xA6LdASR7zuHPw3vzYW91Add7UsoVVcc
-id: commerce_product.default.body
+id: commerce_product.pashmina.body
 field_name: body
 entity_type: commerce_product
-bundle: default
-label: Body
+bundle: pashmina
+label: Description
 description: ''
 required: false
 translatable: true
 default_value: {  }
-default_value_callback: ''
+default_value_callback: null
 settings:
   allowed_formats: {  }
 field_type: text_long
