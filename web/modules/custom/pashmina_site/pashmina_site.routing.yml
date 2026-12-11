@@ -1,0 +1,8 @@
+pashmina_site.home:
+  path: '/home'
+  defaults:
+    _controller: '\Drupal\pashmina_site\Controller\HomeController'
+    _title: 'GI-Certified Pure Kashmiri Pashmina'
+  requirements:
+    # Public marketing home page: intentionally open to everyone.
+    _access: 'TRUE'

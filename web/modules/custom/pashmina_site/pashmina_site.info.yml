@@ -1,0 +1,5 @@
+name: 'Pashmina Site'
+type: module
+description: 'Site-level glue for The Pashmina Studio: the home page route.'
+package: 'Pashmina'
+core_version_requirement: ^11
