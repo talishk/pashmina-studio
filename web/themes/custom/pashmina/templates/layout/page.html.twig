@@ -1,0 +1,42 @@
+{#
+/**
+ * @file
+ * Page layout: site header, main content, site footer.
+ *
+ * The home page (/home, the front page) is composed of SDC sections by
+ * pashmina_site's HomeController; every other page renders regions normally.
+ *
+ * @see template_preprocess_page()
+ * @see pashmina_preprocess_page()
+ */
+#}
+{% if is_front %}
+  {{ include('pashmina:preloader', { logo_src: pashmina.logo_small, wordmark: site_name }, with_context = false) }}
+{% endif %}
+
+{{ include('pashmina:site-header', {
+  logo_src: pashmina.logo_small,
+  home_url: path('<front>'),
+  site_name: site_name,
+  anchor_base: is_front ? '' : path('<front>'),
+  links: pashmina.nav_links,
+  cta: { label: 'Shop Now'|t, url: (is_front ? '' : path('<front>')) ~ '#collection' },
+  social: pashmina.social,
+}, with_context = false) }}
+
+<main id="main-content" class="site-main{{ is_front ? ' site-main--front' : ' site-main--inner container' }}">
+  {{ page.highlighted }}
+  {{ page.content }}
+</main>
+
+{{ page.footer }}
+
+{{ include('pashmina:site-footer', {
+  logo_src: pashmina.logo_small,
+  site_name: site_name,
+  domain: 'thepashminastudio.com',
+  tagline: 'Crafted by 200 Year Old Artisan Houses'|t,
+  made_in: 'Handwoven in Kashmir'|t,
+  top_url: '#main-content',
+  social: pashmina.social,
+}, with_context = false) }}

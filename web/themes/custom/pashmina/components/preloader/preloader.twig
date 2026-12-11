@@ -1,0 +1,23 @@
+{#
+/**
+ * @file
+ * Preloader: rings draw around the seal, counter runs, curtain lifts.
+ */
+#}
+<div class="preloader" aria-hidden="true">
+  <div class="pl-inner">
+    <div class="pl-emblem">
+      <svg class="pl-mono" viewBox="0 0 100 100">
+        <circle class="draw" cx="50" cy="50" r="49" pathLength="1"/>
+        <circle class="draw" cx="50" cy="50" r="45" pathLength="1"/>
+      </svg>
+      <div class="seal pl-seal"><img src="{{ logo_src }}" alt="" width="256" height="256"></div>
+    </div>
+    <div class="pl-word">{{ wordmark }}</div>
+  </div>
+  <div class="pl-count"><span>0</span></div>
+</div>
+<div class="cursor" aria-hidden="true">
+  <div class="cursor-ring"></div>
+  <div class="cursor-dot"></div>
+</div>

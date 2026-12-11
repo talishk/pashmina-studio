@@ -1,0 +1,30 @@
+{#
+/**
+ * @file
+ * Site footer.
+ */
+#}
+<footer class="footer on-dark">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">{{ site_name }}</div>
+        {% if domain %}<div class="footer-url">{{ domain }}</div>{% endif %}
+      </div>
+      <nav class="footer-links" aria-label="{{ 'Social'|t }}">
+        {% for item in social %}<a href="{{ item.url }}" class="link-u">{{ item.label }}</a>{% endfor %}
+      </nav>
+    </div>
+    <div class="footer-sign">
+      <span class="footer-rule" data-line></span>
+      {{ include('pashmina:seal', { src: logo_src, modifier: 'footer-seal' }, with_context = false) }}
+      <span class="footer-rule footer-rule--r" data-line></span>
+    </div>
+    {% if tagline %}<p class="footer-tagline">{{ tagline }}</p>{% endif %}
+    <div class="footer-bottom">
+      <span>&copy; {{ 'now'|date('Y') }} {{ site_name }}</span>
+      {% if made_in %}<span>{{ made_in }}</span>{% endif %}
+      <a href="{{ top_url }}" class="link-u">{{ 'Back to top'|t }} &uarr;</a>
+    </div>
+  </div>
+</footer>

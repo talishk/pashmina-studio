@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * Sign-up band.
+ *
+ * TODO: replace the static form with a Drupal form posting to the mailing-list
+ * provider once chosen.
+ */
+#}
+<section class="section cta on-dark">
+  <div class="container cta-inner">
+    {% if seal_src %}{{ include('pashmina:seal', { src: seal_src, modifier: 'cta-seal' }, with_context = false) }}{% endif %}
+    <h2 class="section-title" data-split="words">{{ title }} {% if title_em %}<em>{{ title_em }}</em>{% endif %}</h2>
+    {% if text %}<p class="cta-sub" data-reveal>{{ text }}</p>{% endif %}
+    <form class="cta-form" data-reveal>
+      <label class="sr-only" for="ctaEmail">{{ 'Email address'|t }}</label>
+      <input id="ctaEmail" type="email" name="email" placeholder="{{ placeholder }}" autocomplete="email" required>
+      {{ include('pashmina:button', { label: button_label, variant: 'gold', small: true, button_type: 'submit' }, with_context = false) }}
+    </form>
+    <p class="cta-success" role="status" hidden>{{ success }}</p>
+  </div>
+</section>

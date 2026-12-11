@@ -1,0 +1,32 @@
+name: 'The Pashmina Studio'
+type: theme
+'base theme': false
+logo: images/logo-256.jpg
+regions:
+  highlighted: Highlighted
+  content: Content
+  footer: Footer
+libraries:
+  - core/normalize
+  - pashmina/base
+  - pashmina/messages
+  - pashmina/global
+  - pashmina/motion
+libraries-extend:
+  user/drupal.user:
+    - pashmina/user
+  core/drupal.dropbutton:
+    - pashmina/dropbutton
+  core/drupal.dialog:
+    - pashmina/dialog
+  file/drupal.file:
+    - pashmina/file
+  core/drupal.item-list:
+    - pashmina/item-list
+  core/drupal.progress:
+    - pashmina/progress
+  core/drupal.tablesort:
+    - pashmina/drupal.tablesort
+description: 'Boutique storefront theme for The Pashmina Studio.'
+core_version_requirement: ^11
+generator: 'starterkit_theme:11.5.0'

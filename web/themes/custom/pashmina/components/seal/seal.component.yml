@@ -1,0 +1,12 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Seal
+description: The round logo medallion (logo JPG cropped to a circle around the emblem).
+status: stable
+props:
+  type: object
+  required: [src]
+  properties:
+    src: { type: string, title: Image URL }
+    alt: { type: string, title: Alt text, description: 'Empty for decorative use.' }
+    modifier: { type: string, title: Extra class }
+    eager: { type: boolean, title: Load eagerly }

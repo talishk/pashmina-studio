@@ -1,0 +1,14 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Sign-up
+description: Newsletter band. Front-end only until a mailing-list provider is wired.
+status: experimental
+props:
+  type: object
+  properties:
+    seal_src: { type: string }
+    title: { type: string }
+    title_em: { type: string }
+    text: { type: string }
+    placeholder: { type: string }
+    button_label: { type: string }
+    success: { type: string }

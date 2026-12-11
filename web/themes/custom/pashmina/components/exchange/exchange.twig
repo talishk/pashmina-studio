@@ -1,0 +1,28 @@
+{#
+/**
+ * @file
+ * Exchange Program.
+ */
+#}
+<section class="section exchange on-dark" id="exchange">
+  <div class="container exchange-grid">
+    <div class="exchange-intro">
+      <span class="eyebrow"><i>03</i> {{ eyebrow }}</span>
+      <h2 class="section-title" data-split="words">{{ title }} {% if title_em %}<em>{{ title_em }}</em>{% endif %}</h2>
+      {% if figure %}<div class="exchange-figure" aria-hidden="true">{{ figure }}<sup>%</sup></div>{% endif %}
+      {% if description %}<p class="exchange-desc" data-reveal>{{ description }}</p>{% endif %}
+      {% if cta %}<div data-reveal>{{ include('pashmina:button', { label: cta.label, url: cta.url, variant: 'light' }, with_context = false) }}</div>{% endif %}
+    </div>
+    <div class="steps">
+      <span class="steps-line" aria-hidden="true"><span></span></span>
+      <ol class="steps-list">
+        {% for step in steps %}
+          <li class="step{{ loop.last ? ' step--final' }}">
+            <div class="step-num">{{ loop.index }}</div>
+            <div><h3>{{ step.title }}</h3><p>{{ step.text }}</p></div>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>

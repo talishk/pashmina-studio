@@ -1,0 +1,31 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Site header
+description: Fixed header with centred seal and full-screen mobile menu.
+status: stable
+props:
+  type: object
+  required: [logo_src, home_url]
+  properties:
+    logo_src: { type: string }
+    home_url: { type: string }
+    site_name: { type: string }
+    anchor_base: { type: string, description: 'Prefix for section anchors: empty on the home page, the home URL elsewhere.' }
+    links:
+      type: array
+      items:
+        type: object
+        properties:
+          label: { type: string }
+          anchor: { type: string }
+    cta:
+      type: object
+      properties:
+        label: { type: string }
+        url: { type: string }
+    social:
+      type: array
+      items:
+        type: object
+        properties:
+          label: { type: string }
+          url: { type: string }

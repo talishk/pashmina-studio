@@ -1,0 +1,111 @@
+# Design tokens and site-wide styles; component CSS ships with each SDC.
+global:
+  css:
+    base:
+      'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap': { type: external }
+      css/pashmina/base.css: {}
+
+# Third-party motion libraries (pinned; see docs/adr/0001).
+vendor.motion:
+  remote: https://gsap.com
+  version: 3.13.0
+  license:
+    name: Standard 'no charge' license
+    url: https://gsap.com/standard-license
+    gpl-compatible: false
+  js:
+    https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js: { type: external, minified: true }
+    https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js: { type: external, minified: true }
+    https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js: { type: external, minified: true }
+
+# One orchestrating behavior: scroll-trigger order and the shared Lenis
+# instance make per-component scripts fragile.
+motion:
+  js:
+    js/motion.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - pashmina/vendor.motion
+
+base:
+  version: VERSION
+  aggregate_target:
+    css: true
+  css:
+    component:
+      css/components/action-links.css: {}
+      css/components/breadcrumb.css: {}
+      css/components/button.css: {}
+      css/components/container-inline.css: {}
+      css/components/details.css: {}
+      css/components/exposed-filters.css: {}
+      css/components/field.css: {}
+      css/components/form.css: {}
+      css/components/icons.css: {}
+      css/components/inline-form.css: {}
+      css/components/link.css: {}
+      css/components/links.css: {}
+      css/components/menu.css: {}
+      css/components/more-link.css: {}
+      css/components/pager.css: {}
+      css/components/tabledrag.css: {}
+      css/components/tableselect.css: {}
+      css/components/tabs.css: {}
+      css/components/textarea.css: {}
+      css/components/ui-dialog.css: {}
+dialog:
+  version: VERSION
+  css:
+    component:
+      css/components/dialog.css: {}
+dropbutton:
+  version: VERSION
+  css:
+    component:
+      css/components/dropbutton.css: {}
+file:
+  version: VERSION
+  css:
+    component:
+      css/components/file.css: {}
+image-widget:
+  version: VERSION
+  css:
+    component:
+      css/components/image-widget.css: {}
+indented:
+  version: VERSION
+  css:
+    component:
+      css/components/indented.css: {}
+messages:
+  version: VERSION
+  css:
+    component:
+      css/components/messages.css: {}
+node:
+  version: VERSION
+  css:
+    component:
+      css/components/node.css: {}
+progress:
+  version: VERSION
+  css:
+    component:
+      css/components/progress.css: {}
+drupal.tablesort:
+  version: VERSION
+  css:
+    component:
+      css/components/tablesort.css: {}
+item-list:
+  version: VERSION
+  css:
+    component:
+      css/components/item-list.css: {}
+user:
+  version: VERSION
+  css:
+    component:
+      css/components/user.css: {}

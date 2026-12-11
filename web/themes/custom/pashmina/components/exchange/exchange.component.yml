@@ -1,0 +1,24 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Exchange
+description: Section 03 — Exchange Program with sticky intro and progressive steps.
+status: stable
+props:
+  type: object
+  properties:
+    eyebrow: { type: string }
+    title: { type: string }
+    title_em: { type: string }
+    figure: { type: string }
+    description: { type: string }
+    cta:
+      type: object
+      properties:
+        label: { type: string }
+        url: { type: string }
+    steps:
+      type: array
+      items:
+        type: object
+        properties:
+          title: { type: string }
+          text: { type: string }

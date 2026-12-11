@@ -1,0 +1,35 @@
+/**
+ * @file
+ * GI certification trust grid.
+ */
+
+/* ---------- GI ---------- */
+.gi { background: var(--ivory); }
+.gi-head { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 100px); align-items: end; margin-bottom: clamp(56px, 7vw, 100px); }
+.gi-desc { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(20px, 1.6vw, 24px); line-height: 1.55; color: var(--ink-soft); }
+.trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink-line); border-bottom: 1px solid var(--ink-line); }
+.trust-item { position: relative; padding: 52px 32px 44px; border-left: 1px solid var(--ink-line); transition: background-color .7s var(--ease); }
+.trust-item:first-child { border-left: 0; }
+.trust-item:hover { background: var(--ivory-2); }
+.trust-num { position: absolute; top: 24px; right: 28px; font-family: var(--display); font-style: italic; font-size: 15px; color: var(--ink-dim); }
+.trust-icon {
+  width: 68px; height: 68px; margin-bottom: 38px; border-radius: 50%;
+  display: grid; place-items: center;
+  border: 1px solid var(--ink-line); color: var(--gold-ink);
+  transition: background-color .7s var(--ease), color .7s, transform .9s var(--ease), border-color .7s;
+}
+.trust-icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+.trust-item:hover .trust-icon { background: var(--emerald); border-color: var(--emerald); color: var(--gold-light); transform: rotate(-10deg) scale(1.06); }
+.trust-item h4 { margin: 0 0 10px; font-family: var(--display); font-weight: 400; font-size: 25px; letter-spacing: -.01em; }
+.trust-item p { margin: 0; font-size: 14px; line-height: 1.7; color: var(--ink-soft); }
+@media (max-width: 1024px) {
+  .trust-grid { grid-template-columns: repeat(2, 1fr); }
+  .trust-item:nth-child(3) { border-left: 0; }
+  .trust-item:nth-child(n+3) { border-top: 1px solid var(--ink-line); }
+}
+@media (max-width: 860px) { .gi-head { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .trust-grid { grid-template-columns: 1fr; }
+  .trust-item { border-left: 0; }
+  .trust-item + .trust-item { border-top: 1px solid var(--ink-line); }
+}

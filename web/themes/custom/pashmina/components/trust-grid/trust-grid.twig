@@ -1,0 +1,38 @@
+{#
+/**
+ * @file
+ * GI trust grid.
+ */
+#}
+{% set icons = {
+  gi: '<path class="draw" pathLength="1" d="M9 12l2 2 4-4"/><circle class="draw" pathLength="1" cx="12" cy="12" r="10"/>',
+  qr: '<rect class="draw" pathLength="1" x="3" y="3" width="18" height="18" rx="2"/><path class="draw" pathLength="1" d="M3 9h18M9 3v18"/>',
+  fiber: '<path class="draw" pathLength="1" d="M12 2L2 7l10 5 10-5-10-5z"/><path class="draw" pathLength="1" d="M2 17l10 5 10-5"/><path class="draw" pathLength="1" d="M2 12l10 5 10-5"/>',
+  artisan: '<path class="draw" pathLength="1" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle class="draw" pathLength="1" cx="12" cy="7" r="4"/>',
+} %}
+{% set numerals = ['i.', 'ii.', 'iii.', 'iv.', 'v.', 'vi.'] %}
+<section class="section gi" id="gi">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow"><i>04</i> {{ eyebrow }}</span>
+      <span class="hairline" data-line></span>
+    </div>
+    <div class="gi-head">
+      <h2 class="section-title" data-split="words">{{ title }} {% if title_em %}<em>{{ title_em }}</em>{% endif %}</h2>
+      {% if description %}<p class="gi-desc" data-reveal>{{ description }}</p>{% endif %}
+    </div>
+    <div class="trust-grid">
+      {% for item in items %}
+        <div class="trust-item" data-reveal>
+          <span class="trust-num">{{ numerals[loop.index0] }}</span>
+          <div class="trust-icon">
+            {# Icon markup is a fixed, theme-owned SVG map — never user input. #}
+            <svg viewBox="0 0 24 24" aria-hidden="true">{{ icons[item.icon]|raw }}</svg>
+          </div>
+          <h4>{{ item.title }}</h4>
+          <p>{% for line in item.lines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

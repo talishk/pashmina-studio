@@ -1,0 +1,34 @@
+{#
+/**
+ * @file
+ * Heritage numbers.
+ */
+#}
+<section class="section heritage" id="heritage">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow"><i>01</i> {{ eyebrow }}</span>
+      <span class="hairline" data-line></span>
+    </div>
+    <div class="heritage-grid">
+      <div class="stat-hero">
+        <span class="stat-big"><span class="counter" data-target="{{ big_number }}">{{ big_number }}</span></span>
+        <span class="stat-cap" data-reveal>{{ big_label }}</span>
+      </div>
+      <div class="heritage-copy">
+        <p class="heritage-lede" data-split="words">{{ lede }} {% if lede_em %}<em>{{ lede_em }}</em>{% endif %}</p>
+        {% if link %}<a href="{{ link.url }}" class="link-arrow" data-reveal>{{ link.label }} <span aria-hidden="true">&rarr;</span></a>{% endif %}
+      </div>
+    </div>
+    <div class="stat-row">
+      {% for stat in stats %}
+        <div class="stat-item" data-reveal>
+          <span class="stat-num">
+            {% if stat.target %}<span class="counter" data-target="{{ stat.target }}" data-suffix="{{ stat.suffix }}">{{ stat.value }}</span>{% else %}{{ stat.value }}{% endif %}
+          </span>
+          <span class="stat-label">{{ stat.label }}</span>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

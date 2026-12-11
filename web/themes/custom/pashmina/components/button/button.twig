@@ -1,0 +1,16 @@
+{#
+/**
+ * @file
+ * Button / link-button.
+ */
+#}
+{% set classes = ['btn', 'btn-' ~ (variant|default('solid')), small ? 'btn-sm', 'magnetic']|filter(c => c) %}
+{% set inner %}
+  <span class="btn-label" data-text="{{ label }}"><span>{{ label }}</span></span>
+  {% if arrow %}<svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>{% endif %}
+{% endset %}
+{% if url %}
+  <a href="{{ url }}" class="{{ classes|join(' ') }}">{{ inner }}</a>
+{% else %}
+  <button type="{{ button_type|default('button') }}" class="{{ classes|join(' ') }}">{{ inner }}</button>
+{% endif %}

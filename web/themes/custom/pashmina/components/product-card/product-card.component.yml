@@ -1,0 +1,24 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Product card
+description: Collection tier card. Shows image_src when given, else a woven placeholder.
+status: stable
+props:
+  type: object
+  required: [name]
+  properties:
+    index: { type: string }
+    tier: { type: string }
+    name: { type: string }
+    description: { type: string }
+    price: { type: string }
+    price_note: { type: string }
+    badge: { type: string }
+    url: { type: string }
+    image_src: { type: string }
+    image_alt: { type: string }
+    placeholder:
+      type: string
+      enum: [stole, shawl, heirloom]
+    placeholder_label: { type: string }
+    arch: { type: boolean }
+    featured: { type: boolean }

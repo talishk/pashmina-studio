@@ -1,0 +1,41 @@
+{#
+/**
+ * @file
+ * Hero.
+ */
+#}
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      {% if eyebrow %}<span class="eyebrow hero-eyebrow">{{ eyebrow }}</span>{% endif %}
+      <h1 class="hero-title" aria-label="{{ title_line1 }} {{ title_line2 }}">
+        <span class="hero-line" aria-hidden="true">{{ title_line1 }}</span>
+        {% if title_line2 %}<span class="hero-line hero-line--2" aria-hidden="true">{{ title_line2 }}</span>{% endif %}
+      </h1>
+      {% if tagline %}<p class="hero-tagline">{{ tagline }}</p>{% endif %}
+      {% if description %}<p class="hero-desc">{{ description }}</p>{% endif %}
+      <div class="hero-ctas">
+        {% if primary_cta %}{{ include('pashmina:button', { label: primary_cta.label, url: primary_cta.url, variant: 'solid', arrow: true }, with_context = false) }}{% endif %}
+        {% if secondary_cta %}{{ include('pashmina:button', { label: secondary_cta.label, url: secondary_cta.url, variant: 'ghost' }, with_context = false) }}{% endif %}
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-emblem">
+        <svg class="emblem-ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="ringPath" d="M60,60 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs>
+          <circle cx="60" cy="60" r="59.6" class="ring-line"/>
+          <circle cx="60" cy="60" r="50.4" class="ring-line ring-line--dash"/>
+          {% if ring_text %}
+            <g class="badge-spin"><text class="badge-text"><textPath href="#ringPath" textLength="342">{{ ring_text }}</textPath></text></g>
+          {% endif %}
+        </svg>
+        <div class="seal hero-seal">
+          <img src="{{ emblem_src }}" alt="{{ emblem_alt }}" width="1264" height="1264" fetchpriority="high">
+        </div>
+      </div>
+      {% if caption %}<span class="hero-caption">{{ caption }}</span>{% endif %}
+    </div>
+  </div>
+  <div class="hero-scroll"><span>{{ 'Scroll'|t }}</span><i></i></div>
+</section>

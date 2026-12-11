@@ -1,0 +1,9 @@
+{#
+/**
+ * @file
+ * Logo seal. Decorative unless alt text is given.
+ */
+#}
+<span class="seal {{ modifier }}"{% if not alt %} aria-hidden="true"{% endif %}>
+  <img src="{{ src }}" alt="{{ alt|default('') }}" width="256" height="256"{% if not eager %} loading="lazy"{% else %} fetchpriority="high"{% endif %}>
+</span>

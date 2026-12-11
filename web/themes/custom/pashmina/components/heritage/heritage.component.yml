@@ -1,0 +1,26 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Heritage
+description: Section 01 — big counter, lede and stat row.
+status: stable
+props:
+  type: object
+  properties:
+    eyebrow: { type: string }
+    big_number: { type: integer }
+    big_label: { type: string }
+    lede: { type: string }
+    lede_em: { type: string }
+    link:
+      type: object
+      properties:
+        label: { type: string }
+        url: { type: string }
+    stats:
+      type: array
+      items:
+        type: object
+        properties:
+          value: { type: string, description: 'Rendered value (also the no-JS fallback).' }
+          target: { type: integer, description: 'Counter target; omit for a static value.' }
+          suffix: { type: string }
+          label: { type: string }

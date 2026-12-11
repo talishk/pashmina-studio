@@ -1,0 +1,36 @@
+{#
+/**
+ * @file
+ * Site header + mobile menu.
+ */
+#}
+<header class="nav" id="nav">
+  <nav class="nav-links" aria-label="{{ 'Primary'|t }}">
+    {% for link in links %}
+      <a href="{{ anchor_base }}#{{ link.anchor }}" class="link-u">{{ link.label }}</a>
+    {% endfor %}
+  </nav>
+  <a href="{{ home_url }}" class="nav-brand" aria-label="{{ '@name, home'|t({'@name': site_name}) }}">
+    {{ include('pashmina:seal', { src: logo_src, modifier: 'nav-seal', eager: true }, with_context = false) }}
+    <span>{{ site_name }}</span>
+  </a>
+  <div class="nav-actions">
+    {% if cta %}
+      <span class="nav-cta">{{ include('pashmina:button', { label: cta.label, url: cta.url, variant: 'solid', small: true }, with_context = false) }}</span>
+    {% endif %}
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="{{ 'Open menu'|t }}">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-links" aria-label="{{ 'Mobile'|t }}">
+    {% for link in links %}
+      <a href="{{ anchor_base }}#{{ link.anchor }}"><i>{{ '%02d'|format(loop.index) }}</i><span>{{ link.label }}</span></a>
+    {% endfor %}
+  </nav>
+  <div class="menu-foot">
+    {% for item in social %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}
+  </div>
+</div>

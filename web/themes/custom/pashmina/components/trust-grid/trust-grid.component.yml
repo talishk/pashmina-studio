@@ -1,0 +1,23 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Trust grid
+description: Section 04 — GI certification proof points with drawn icons.
+status: stable
+props:
+  type: object
+  properties:
+    eyebrow: { type: string }
+    title: { type: string }
+    title_em: { type: string }
+    description: { type: string }
+    items:
+      type: array
+      items:
+        type: object
+        properties:
+          icon:
+            type: string
+            enum: [gi, qr, fiber, artisan]
+          title: { type: string }
+          lines:
+            type: array
+            items: { type: string }

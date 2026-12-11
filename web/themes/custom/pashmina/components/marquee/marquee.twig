@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Trust marquee. The group is rendered twice for a seamless loop.
+ */
+#}
+<div class="marquee" aria-label="{{ items|join(', ') }}">
+  <div class="marquee-track" aria-hidden="true">
+    {% for i in 1..2 %}
+      <div class="marquee-group">
+        {% for item in items %}<span>{{ item }}</span><span class="dot">&#10022;</span>{% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</div>

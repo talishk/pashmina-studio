@@ -1,0 +1,28 @@
+{#
+/**
+ * @file
+ * Collection gallery. Cards use pashmina:product-card.
+ */
+#}
+<section class="collection" id="collection">
+  <div class="collection-track">
+    <div class="collection-intro">
+      <span class="eyebrow"><i>02</i> {{ eyebrow }}</span>
+      <h2 class="section-title" data-split="words">{{ title }} {% if title_em %}<em>{{ title_em }}</em>{% endif %}</h2>
+      {% if intro %}<p>{{ intro }}</p>{% endif %}
+      <div class="collection-meta">
+        <div class="collection-progress"><span></span></div>
+        <span class="collection-hint">{{ hint }}</span>
+      </div>
+    </div>
+    {% for card in cards %}
+      {{ include('pashmina:product-card', card, with_context = false) }}
+    {% endfor %}
+    {% if end_text %}
+      <div class="collection-end">
+        <p>{{ end_text }}</p>
+        {% if end_cta %}{{ include('pashmina:button', { label: end_cta.label, url: end_cta.url, variant: 'ghost' }, with_context = false) }}{% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>

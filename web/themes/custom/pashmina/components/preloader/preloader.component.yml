@@ -1,0 +1,10 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Preloader
+description: Intro screen (motion only). Hidden by CSS unless html.motion is set.
+status: stable
+props:
+  type: object
+  required: [logo_src]
+  properties:
+    logo_src: { type: string }
+    wordmark: { type: string }

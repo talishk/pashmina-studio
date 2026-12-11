@@ -1,0 +1,82 @@
+/**
+ * @file
+ * Hero: title, copy, logo emblem.
+ */
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh; min-height: 100svh;
+  display: flex; align-items: center;
+  padding: calc(var(--nav-h) + 40px) 0 90px;
+  overflow: hidden;
+  background: radial-gradient(70% 60% at 78% 42%, #FBF8F1 0%, var(--ivory) 62%);
+}
+.hero-grid { width: 100%; display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(40px, 6vw, 110px); align-items: center; }
+.hero-title {
+  margin: 24px 0 30px;
+  font-family: var(--display); font-weight: 400;
+  font-size: clamp(44px, 8.4vw, 146px);
+  line-height: .94; letter-spacing: -0.04em;
+}
+.hero-line { display: block; overflow: hidden; padding-bottom: .06em; white-space: nowrap; }
+.hero-line--2 { font-style: italic; padding-left: .85em; color: var(--emerald); }
+.hero-tagline {
+  display: flex; align-items: center; gap: 16px; margin: 0 0 18px;
+  font-size: 11.5px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-ink);
+}
+.hero-tagline::before { content: ''; width: 48px; height: 1px; background: var(--gold); }
+.hero-desc {
+  max-width: 440px; margin: 0 0 42px;
+  font-family: var(--serif); font-style: italic; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.45;
+  color: var(--ink-soft);
+}
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-visual { position: relative; justify-self: end; width: 100%; max-width: 540px; }
+
+.hero-emblem { position: relative; aspect-ratio: 1; perspective: 1200px; }
+.emblem-ring { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ring-line { fill: none; stroke: rgba(126, 97, 38, .45); stroke-width: .3; }
+.ring-line--dash { stroke-dasharray: .6 1.6; }
+.badge-text { font-family: var(--sans); font-size: 5.6px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; fill: var(--gold-ink); }
+.badge-spin { transform-origin: 60px 60px; animation: spin 40s linear infinite; }
+.hero-seal {
+  position: absolute; inset: 14%;
+  box-shadow: 0 50px 90px -30px rgba(2, 40, 19, .65), 0 0 0 1px rgba(184, 147, 74, .35);
+  transform-style: preserve-3d;
+}
+/* Gold-foil sheen sweeping across the emblem */
+.hero-seal::after {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 236, 180, .38) 48%, transparent 60%);
+  background-size: 250% 100%;
+  mix-blend-mode: soft-light;
+  animation: sheen 7s var(--ease-io) infinite;
+}
+@keyframes sheen { 0%, 25% { background-position: 130% 0; } 75%, 100% { background-position: -30% 0; } }
+
+.hero-caption {
+  position: absolute; right: -34px; top: 48px;
+  writing-mode: vertical-rl;
+  font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--ink-dim);
+}
+.hero-scroll {
+  position: absolute; left: var(--gutter); bottom: 34px;
+  display: flex; align-items: center; gap: 14px;
+  font-size: 10px; font-weight: 600; letter-spacing: .32em; text-transform: uppercase; color: var(--ink-dim);
+}
+.hero-scroll i { position: relative; width: 64px; height: 1px; overflow: hidden; background: var(--ink-line); }
+.hero-scroll i::after { content: ''; position: absolute; inset: 0; background: var(--gold); animation: scrollLine 2.4s var(--ease-io) infinite; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes scrollLine { 0% { transform: translateX(-100%); } 60%, 100% { transform: translateX(100%); } }
+
+@media (max-width: 1240px) { .hero-caption { display: none; } }
+@media (max-width: 960px) {
+  .hero { padding-bottom: 72px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-title { font-size: clamp(44px, 13vw, 96px); }
+  .hero-visual { justify-self: center; max-width: 440px; margin-top: 12px; }
+  .hero-scroll { display: none; }
+}

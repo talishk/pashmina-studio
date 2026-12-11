@@ -1,0 +1,20 @@
+/**
+ * @file
+ * Trust marquee band.
+ */
+
+/* ---------- Marquee ---------- */
+.marquee {
+  overflow: hidden;
+  padding: 26px 0;
+  background: var(--emerald); color: var(--cream);
+  border-block: 1px solid rgba(217, 188, 122, .2);
+}
+.marquee-track { display: flex; width: max-content; will-change: transform; }
+.marquee-group { display: flex; align-items: center; gap: 44px; padding-right: 44px; }
+.marquee-group span { font-family: var(--display); font-style: italic; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.2; white-space: nowrap; letter-spacing: -.01em; }
+.marquee-group .dot { font-style: normal; font-size: 13px; color: var(--gold-light); }
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track { animation: marquee 48s linear infinite; }
+}
+@keyframes marquee { to { transform: translateX(-50%); } }

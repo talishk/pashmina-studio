@@ -1,0 +1,18 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Button
+description: Pill button with rolling label, optional arrow and magnetic hover.
+status: stable
+props:
+  type: object
+  required: [label]
+  properties:
+    label: { type: string }
+    url: { type: string, description: 'Renders a link when set, otherwise a button.' }
+    variant:
+      type: string
+      enum: [solid, ghost, light, gold]
+    small: { type: boolean }
+    arrow: { type: boolean }
+    button_type:
+      type: string
+      enum: [button, submit]

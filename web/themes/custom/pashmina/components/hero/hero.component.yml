@@ -1,0 +1,27 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Hero
+description: Home hero with split title and the logo emblem.
+status: stable
+props:
+  type: object
+  required: [title_line1, emblem_src]
+  properties:
+    eyebrow: { type: string }
+    title_line1: { type: string }
+    title_line2: { type: string }
+    tagline: { type: string }
+    description: { type: string }
+    primary_cta:
+      type: object
+      properties:
+        label: { type: string }
+        url: { type: string }
+    secondary_cta:
+      type: object
+      properties:
+        label: { type: string }
+        url: { type: string }
+    emblem_src: { type: string }
+    emblem_alt: { type: string }
+    ring_text: { type: string }
+    caption: { type: string }

@@ -1,0 +1,20 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Site footer
+description: Footer with seal sign-off.
+status: stable
+props:
+  type: object
+  properties:
+    logo_src: { type: string }
+    site_name: { type: string }
+    domain: { type: string }
+    tagline: { type: string }
+    made_in: { type: string }
+    top_url: { type: string }
+    social:
+      type: array
+      items:
+        type: object
+        properties:
+          label: { type: string }
+          url: { type: string }

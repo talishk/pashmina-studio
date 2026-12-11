@@ -1,0 +1,21 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Collection
+description: Section 02 — pinned horizontal gallery on desktop, stacked on mobile.
+status: stable
+props:
+  type: object
+  properties:
+    eyebrow: { type: string }
+    title: { type: string }
+    title_em: { type: string }
+    intro: { type: string }
+    hint: { type: string }
+    cards:
+      type: array
+      items: { type: object }
+    end_text: { type: string }
+    end_cta:
+      type: object
+      properties:
+        label: { type: string }
+        url: { type: string }

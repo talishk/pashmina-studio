@@ -1,0 +1,29 @@
+{#
+/**
+ * @file
+ * Product / tier card.
+ */
+#}
+{% set classes = ['card', arch ? 'card--arch', featured ? 'card--featured']|filter(c => c) %}
+<article class="{{ classes|join(' ') }}">
+  <div class="card-frame">
+    <div class="card-zoom">
+      {% if image_src %}
+        <img class="card-media" src="{{ image_src }}" alt="{{ image_alt }}" loading="lazy">
+      {% else %}
+        <div class="card-media weave weave--{{ placeholder|default('stole') }}"></div>
+      {% endif %}
+    </div>
+    {% if index %}<span class="card-index">{{ index }}</span>{% endif %}
+    {% if not image_src and placeholder_label %}<span class="frame-label">{{ placeholder_label }}</span>{% endif %}
+  </div>
+  <div class="card-body">
+    <div class="card-row">
+      {% if tier %}<span class="card-tier">{{ tier }}</span>{% endif %}
+      {% if badge %}<span class="card-badge">{{ badge }}</span>{% endif %}
+    </div>
+    <h3 class="card-name">{% if url %}<a href="{{ url }}">{{ name }}</a>{% else %}{{ name }}{% endif %}</h3>
+    {% if description %}<p class="card-desc">{{ description }}</p>{% endif %}
+    {% if price %}<div class="card-price"><span class="price">{{ price }}</span>{% if price_note %}<span class="price-note">{{ price_note }}</span>{% endif %}</div>{% endif %}
+  </div>
+</article>
