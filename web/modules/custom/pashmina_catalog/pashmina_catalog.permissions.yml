@@ -1,0 +1,6 @@
+administer pashmina pieces:
+  title: 'Administer pieces'
+  description: 'Create, edit and delete pieces, and download their QR codes.'
+  restrict access: true
+view pashmina pieces:
+  title: 'View published piece provenance pages'

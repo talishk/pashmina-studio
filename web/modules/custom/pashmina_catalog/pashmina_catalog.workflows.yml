@@ -1,0 +1,32 @@
+# Lifecycle of one physical piece. A sale and the Exchange Program move it
+# along; a piece returned through the exchange is relisted as pre-loved.
+pashmina_piece:
+  id: pashmina_piece
+  group: pashmina_piece
+  label: 'Piece lifecycle'
+  states:
+    available:
+      label: 'Available'
+    sold:
+      label: 'Sold'
+    in_exchange:
+      label: 'In exchange'
+    retired:
+      label: 'Retired'
+  transitions:
+    sell:
+      label: 'Sell'
+      from: [available]
+      to: sold
+    start_exchange:
+      label: 'Start exchange'
+      from: [sold]
+      to: in_exchange
+    relist:
+      label: 'Relist as pre-loved'
+      from: [in_exchange]
+      to: available
+    retire:
+      label: 'Retire'
+      from: [available, sold, in_exchange]
+      to: retired

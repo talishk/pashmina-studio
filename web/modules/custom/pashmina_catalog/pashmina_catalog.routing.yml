@@ -1,0 +1,20 @@
+pashmina_catalog.provenance:
+  path: '/p/{code}'
+  defaults:
+    _controller: '\Drupal\pashmina_catalog\Controller\ProvenanceController'
+    _title_callback: '\Drupal\pashmina_catalog\Controller\ProvenanceController::title'
+  requirements:
+    # Access is decided per piece (published + permission) in the controller.
+    _access: 'TRUE'
+    code: '[A-Za-z0-9\-]+'
+
+pashmina_catalog.piece_qr:
+  path: '/admin/commerce/pieces/{pashmina_piece}/qr.svg'
+  defaults:
+    _controller: '\Drupal\pashmina_catalog\Controller\QrCodeController'
+  requirements:
+    _permission: 'administer pashmina pieces'
+  options:
+    parameters:
+      pashmina_piece:
+        type: entity:pashmina_piece

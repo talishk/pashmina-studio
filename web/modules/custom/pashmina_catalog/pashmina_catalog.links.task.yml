@@ -1,0 +1,9 @@
+entity.pashmina_piece.edit_form:
+  route_name: entity.pashmina_piece.edit_form
+  base_route: entity.pashmina_piece.edit_form
+  title: 'Edit'
+entity.pashmina_piece.delete_form:
+  route_name: entity.pashmina_piece.delete_form
+  base_route: entity.pashmina_piece.edit_form
+  title: 'Delete'
+  weight: 10

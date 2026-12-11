@@ -1,0 +1,12 @@
+name: 'Pashmina Catalog'
+type: module
+description: 'Physical pieces with provenance (GI certificate, artisan, QR), and their lifecycle through sale and exchange.'
+package: 'Pashmina'
+core_version_requirement: ^11
+dependencies:
+  - commerce:commerce_product
+  - commerce:commerce_order
+  - drupal:media
+  - drupal:node
+  - drupal:taxonomy
+  - state_machine:state_machine

@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * A piece's provenance page.
+ *
+ * Available variables:
+ * - piece: The pashmina_piece entity.
+ * - content: Rendered fields.
+ * - view_mode: View mode.
+ * - attributes: HTML attributes for the wrapper.
+ */
+#}
+<article{{ attributes.addClass('piece', 'piece--' ~ view_mode|clean_class) }}>
+  {{ content }}
+</article>

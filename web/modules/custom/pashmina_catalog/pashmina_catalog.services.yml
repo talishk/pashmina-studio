@@ -1,0 +1,13 @@
+services:
+  _defaults:
+    autowire: true
+
+  pashmina_catalog.piece_availability_checker:
+    class: Drupal\pashmina_catalog\PieceAvailabilityChecker
+    tags:
+      - { name: commerce_order.availability_checker }
+
+  pashmina_catalog.order_placed_subscriber:
+    class: Drupal\pashmina_catalog\EventSubscriber\OrderPlacedSubscriber
+    tags:
+      - { name: event_subscriber }

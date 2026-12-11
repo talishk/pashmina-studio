@@ -1,0 +1,5 @@
+entity.pashmina_piece.add_form:
+  route_name: entity.pashmina_piece.add_form
+  title: 'Add piece'
+  appears_on:
+    - entity.pashmina_piece.collection

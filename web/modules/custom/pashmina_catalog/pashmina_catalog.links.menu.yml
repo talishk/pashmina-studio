@@ -1,0 +1,6 @@
+entity.pashmina_piece.collection:
+  title: 'Pieces'
+  description: 'Physical pieces, their provenance and lifecycle.'
+  route_name: entity.pashmina_piece.collection
+  parent: commerce.admin_commerce
+  weight: 5
