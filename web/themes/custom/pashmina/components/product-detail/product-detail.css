@@ -1,0 +1,48 @@
+/**
+ * @file
+ * Product page.
+ */
+
+.pd { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(40px, 6vw, 110px); align-items: start; }
+.pd-gallery { display: grid; gap: 16px; }
+.pd-frame { margin: 0; overflow: hidden; border-radius: 4px; background: var(--ivory-2); aspect-ratio: 4 / 5; }
+.pd-frame--lead { border-radius: 999px 999px 4px 4px; }
+.pd-frame img, .pd-placeholder { width: 100%; height: 100%; object-fit: cover; transition: transform 1.6s var(--ease); }
+.pd-frame:hover img { transform: scale(1.04); }
+
+.pd-sticky { position: sticky; top: calc(var(--nav-h) + var(--drupal-displace-offset-top, 0px) + 32px); }
+.pd-meta { display: flex; align-items: center; gap: 14px; }
+.pd-tag { padding: 6px 12px; border-radius: 999px; background: var(--emerald); color: var(--cream); font-size: 9.5px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+.pd-title { margin: 18px 0 14px; font-family: var(--display); font-weight: 400; font-size: clamp(40px, 4.4vw, 68px); line-height: 1.02; letter-spacing: -.03em; }
+.pd-price { margin: 0 0 32px; font-family: var(--display); font-size: 30px; color: var(--emerald); }
+.pd-sold { margin: 0 0 32px; font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--gold-ink); }
+
+/* Commerce add-to-cart form, restyled to match .btn */
+.pd-cart form { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.pd-cart .form-item { margin: 0; }
+.pd-cart select { padding: 14px 18px; border: 1px solid var(--ink-line); border-radius: 999px; background: transparent; font: inherit; }
+.pd-cart .form-submit {
+  padding: 19px 44px; border: 1px solid var(--emerald); border-radius: 999px;
+  background: var(--emerald); color: var(--cream); cursor: pointer;
+  font: 600 11.5px/1.2 var(--sans); letter-spacing: .24em; text-transform: uppercase;
+  transition: background-color .6s var(--ease), color .6s var(--ease), border-color .6s;
+}
+.pd-cart .form-submit:hover, .pd-cart .form-submit:focus-visible { background: var(--gold); border-color: var(--gold); color: var(--emerald-2); }
+
+.pd-story { margin: 44px 0 0; padding-top: 32px; border-top: 1px solid var(--ink-line); color: var(--ink-soft); }
+.pd-story p:first-child { margin-top: 0; font-family: var(--serif); font-style: italic; font-size: 22px; line-height: 1.5; color: var(--ink); }
+
+.pd-provenance { margin-top: 40px; padding: 28px 30px; border: 1px solid var(--ink-line); border-radius: 4px; background: var(--ivory-2); }
+.pd-label { display: block; margin-bottom: 14px; font-size: 11px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-ink); }
+.pd-provenance dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; margin: 0 0 20px; font-size: 14.5px; }
+.pd-provenance dt { color: var(--ink-dim); }
+.pd-provenance dd { margin: 0; }
+
+.pd-assurances { list-style: none; margin: 32px 0 0; padding: 0; font-size: 13.5px; color: var(--ink-soft); }
+.pd-assurances li { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--ink-line); }
+.pd-assurances li::before { content: '\2726'; color: var(--gold); }
+
+@media (max-width: 900px) {
+  .pd { grid-template-columns: 1fr; }
+  .pd-sticky { position: static; }
+}

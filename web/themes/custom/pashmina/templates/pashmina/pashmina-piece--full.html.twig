@@ -1,0 +1,14 @@
+{#
+/**
+ * @file
+ * Provenance page. The view model comes from pashmina_catalog's
+ * CatalogPresenter (see PashminaCatalogHooks::preprocessPiece()).
+ */
+#}
+{% if provenance %}
+  {{ include('pashmina:provenance', provenance|merge({
+    craft_details: content.craft_details,
+  }), with_context = false) }}
+{% else %}
+  <article{{ attributes }}>{{ content }}</article>
+{% endif %}

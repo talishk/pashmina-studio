@@ -1,0 +1,29 @@
+/**
+ * @file
+ * Provenance page.
+ */
+
+.pv-head { text-align: center; max-width: 820px; margin: 0 auto clamp(56px, 7vw, 96px); }
+.pv-title { margin: 20px 0 28px; font-family: var(--display); font-weight: 400; font-size: clamp(40px, 5vw, 76px); line-height: 1.02; letter-spacing: -.03em; }
+.pv-code { display: inline-flex; flex-direction: column; gap: 6px; padding: 18px 36px; border: 1px solid var(--gold); border-radius: 999px; }
+.pv-code-label { font-size: 10px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--gold-ink); }
+.pv-code-value { font-family: var(--display); font-size: 26px; letter-spacing: .08em; }
+.pv-verified { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 24px 0 0; font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--emerald); }
+.pv-verified svg { width: 22px; height: 22px; fill: none; stroke: var(--gold-ink); stroke-width: 1.4; }
+
+.pv-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(40px, 6vw, 100px); align-items: start; }
+.pv-gallery { display: grid; gap: 16px; }
+.pv-frame { margin: 0; overflow: hidden; border-radius: 4px; aspect-ratio: 4 / 5; background: var(--ivory-2); }
+.pv-frame:first-child { border-radius: 999px 999px 4px 4px; }
+.pv-frame img, .pv-placeholder { width: 100%; height: 100%; object-fit: cover; }
+
+.pv-facts { display: grid; gap: 20px; }
+.pv-card { padding: 30px 32px; border: 1px solid var(--ink-line); border-radius: 4px; background: var(--ivory-2); }
+.pv-artisan { margin: 0 0 18px; font-family: var(--display); font-weight: 400; font-size: 32px; letter-spacing: -.02em; }
+.pv-card dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; margin: 0; font-size: 14.5px; }
+.pv-card dt { color: var(--ink-dim); }
+.pv-card dd { margin: 0; }
+.pv-details { color: var(--ink-soft); }
+.pv-docs { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+
+@media (max-width: 900px) { .pv-grid { grid-template-columns: 1fr; } }

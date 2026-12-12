@@ -1,0 +1,33 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Product detail
+description: 'Product page: gallery, price and add to bag, provenance, assurances.'
+status: stable
+props:
+  type: object
+  required: [name]
+  properties:
+    name: { type: string }
+    tier: { type: string }
+    price: { type: string }
+    available: { type: boolean }
+    preloved: { type: boolean }
+    exchange_eligible: { type: boolean }
+    images:
+      type: array
+      items:
+        type: object
+        properties:
+          src: { type: string }
+          alt: { type: string }
+    piece:
+      type: [object, 'null']
+      properties:
+        code: { type: string }
+        provenance_url: { type: string }
+        artisan:
+          type: [object, 'null']
+slots:
+  add_to_cart:
+    title: Add to bag form
+  story:
+    title: Description

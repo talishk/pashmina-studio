@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Pashmina product page. The view model comes from pashmina_catalog's
+ * CatalogPresenter (see PashminaCatalogHooks::preprocessCommerceProduct()).
+ */
+#}
+{% if pashmina_product %}
+  {{ include('pashmina:product-detail', pashmina_product|merge({
+    add_to_cart: product.variations,
+    story: product.body,
+  }), with_context = false) }}
+{% else %}
+  <article{{ attributes }}>{{ product }}</article>
+{% endif %}

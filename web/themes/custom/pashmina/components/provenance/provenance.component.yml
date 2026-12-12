@@ -1,0 +1,36 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Provenance
+description: 'Public provenance page for one piece, reached from its QR code.'
+status: stable
+props:
+  type: object
+  required: [name, code]
+  properties:
+    name: { type: string }
+    code: { type: string }
+    state: { type: string }
+    images:
+      type: array
+      items:
+        type: object
+        properties:
+          src: { type: string }
+          alt: { type: string }
+    artisan:
+      type: [object, 'null']
+      properties:
+        name: { type: string }
+        url: { type: string }
+        craft: { type: string }
+        house: { type: string }
+        region: { type: string }
+    documents:
+      type: array
+      items:
+        type: object
+        properties:
+          label: { type: string }
+          url: { type: string }
+slots:
+  craft_details:
+    title: Craft details

@@ -1,0 +1,62 @@
+{#
+/**
+ * @file
+ * Provenance page: the certificate of a single piece.
+ */
+#}
+<article class="pv">
+  <header class="pv-head">
+    <span class="eyebrow">{{ 'Certificate of provenance'|t }}</span>
+    <h1 class="pv-title">{{ name }}</h1>
+    <div class="pv-code">
+      <span class="pv-code-label">{{ 'Provenance code'|t }}</span>
+      <span class="pv-code-value">{{ code }}</span>
+    </div>
+    <p class="pv-verified">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+      {{ 'Verified by The Pashmina Studio'|t }}{% if state %} · {{ state }}{% endif %}
+    </p>
+  </header>
+
+  <div class="pv-grid">
+    <div class="pv-gallery">
+      {% for image in images %}
+        <figure class="pv-frame" data-reveal><img src="{{ image.src }}" alt="{{ image.alt }}" loading="lazy"></figure>
+      {% else %}
+        <figure class="pv-frame"><div class="pv-placeholder weave weave--shawl"></div></figure>
+      {% endfor %}
+    </div>
+
+    <div class="pv-facts">
+      {% if artisan %}
+        <section class="pv-card" data-reveal>
+          <span class="pd-label">{{ 'Artisan'|t }}</span>
+          <h2 class="pv-artisan"><a href="{{ artisan.url }}" class="link-u">{{ artisan.name }}</a></h2>
+          <dl>
+            {% if artisan.craft %}<dt>{{ 'Craft'|t }}</dt><dd>{{ artisan.craft }}</dd>{% endif %}
+            {% if artisan.house %}<dt>{{ 'Artisan house'|t }}</dt><dd>{{ artisan.house }}</dd>{% endif %}
+            {% if artisan.region %}<dt>{{ 'Region'|t }}</dt><dd>{{ artisan.region }}</dd>{% endif %}
+          </dl>
+        </section>
+      {% endif %}
+
+      {% if craft_details %}
+        <section class="pv-card" data-reveal>
+          <span class="pd-label">{{ 'The making'|t }}</span>
+          <div class="pv-details">{{ craft_details }}</div>
+        </section>
+      {% endif %}
+
+      {% if documents %}
+        <section class="pv-card" data-reveal>
+          <span class="pd-label">{{ 'Certification'|t }}</span>
+          <ul class="pv-docs">
+            {% for doc in documents %}
+              <li><a href="{{ doc.url }}" class="link-arrow" target="_blank" rel="noopener">{{ doc.label }} <span aria-hidden="true">&#8599;</span></a></li>
+            {% endfor %}
+          </ul>
+        </section>
+      {% endif %}
+    </div>
+  </div>
+</article>

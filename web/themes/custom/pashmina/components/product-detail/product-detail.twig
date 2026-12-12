@@ -1,0 +1,59 @@
+{#
+/**
+ * @file
+ * Product page.
+ */
+#}
+<article class="pd">
+  <div class="pd-gallery">
+    {% for image in images %}
+      <figure class="pd-frame{{ loop.first ? ' pd-frame--lead' }}" data-reveal>
+        <img src="{{ image.src }}" alt="{{ image.alt }}"{% if not loop.first %} loading="lazy"{% endif %}>
+      </figure>
+    {% else %}
+      <figure class="pd-frame pd-frame--lead"><div class="pd-placeholder weave weave--shawl"></div></figure>
+    {% endfor %}
+  </div>
+
+  <div class="pd-info">
+    <div class="pd-sticky">
+      <div class="pd-meta">
+        {% if tier %}<span class="eyebrow">{{ tier }}</span>{% endif %}
+        {% if preloved %}<span class="pd-tag">{{ 'Pre-loved'|t }}</span>{% endif %}
+      </div>
+      <h1 class="pd-title">{{ name }}</h1>
+      {% if price %}<p class="pd-price">{{ price }}</p>{% endif %}
+
+      {% if available %}
+        <div class="pd-cart">{{ add_to_cart }}</div>
+      {% else %}
+        <p class="pd-sold">{{ 'This piece has found its home.'|t }}</p>
+      {% endif %}
+
+      {% if story %}<div class="pd-story">{{ story }}</div>{% endif %}
+
+      {% if piece %}
+        <div class="pd-provenance">
+          <span class="pd-label">{{ 'Provenance'|t }}</span>
+          <dl>
+            <dt>{{ 'Code'|t }}</dt><dd>{{ piece.code }}</dd>
+            {% if piece.artisan %}
+              <dt>{{ 'Artisan'|t }}</dt>
+              <dd><a href="{{ piece.artisan.url }}" class="link-u">{{ piece.artisan.name }}</a>{% if piece.artisan.craft %}, {{ piece.artisan.craft }}{% endif %}</dd>
+            {% endif %}
+          </dl>
+          {% if piece.provenance_url %}
+            <a href="{{ piece.provenance_url }}" class="link-arrow">{{ 'Verify this piece'|t }} <span aria-hidden="true">&rarr;</span></a>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      <ul class="pd-assurances">
+        <li>{{ 'Government GI certified'|t }}</li>
+        <li>{{ 'QR-verifiable provenance'|t }}</li>
+        {% if exchange_eligible %}<li>{{ 'Eligible for the Exchange Program: 70% store credit'|t }}</li>{% endif %}
+        <li>{{ 'Insured worldwide delivery'|t }}</li>
+      </ul>
+    </div>
+  </div>
+</article>
