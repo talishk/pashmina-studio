@@ -2,6 +2,10 @@ services:
   _defaults:
     autowire: true
 
+  Drupal\pashmina_catalog\CatalogPresenter: ~
+  pashmina_catalog.presenter:
+    alias: Drupal\pashmina_catalog\CatalogPresenter
+
   pashmina_catalog.piece_availability_checker:
     class: Drupal\pashmina_catalog\PieceAvailabilityChecker
     tags:

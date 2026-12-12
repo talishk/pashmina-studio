@@ -157,7 +157,7 @@ class Piece extends ContentEntityBase implements PieceInterface {
       ->setLabel(new TranslatableMarkup('Craft details'))
       ->setDescription(new TranslatableMarkup('Weave, embroidery, dimensions, hours of work.'))
       ->setDisplayOptions('form', ['type' => 'text_textarea', 'weight' => 10])
-      ->setDisplayOptions('view', ['label' => 'above', 'type' => 'text_default', 'weight' => 10])
+      ->setDisplayOptions('view', ['label' => 'hidden', 'type' => 'text_default', 'weight' => 10])
       ->setDisplayConfigurable('form', TRUE)
       ->setDisplayConfigurable('view', TRUE);
 
