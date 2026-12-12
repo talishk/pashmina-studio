@@ -2,4 +2,6 @@ name: 'Pashmina Site'
 type: module
 description: 'Site-level glue for The Pashmina Studio: the home page route.'
 package: 'Pashmina'
+dependencies:
+  - pashmina_catalog:pashmina_catalog
 core_version_requirement: ^11

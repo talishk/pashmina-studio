@@ -4,23 +4,26 @@ declare(strict_types=1);
 
 namespace Drupal\pashmina_site\Controller;
 
+use Drupal\Core\Cache\CacheableMetadata;
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\Extension\ThemeExtensionList;
 use Drupal\Core\File\FileUrlGeneratorInterface;
+use Drupal\pashmina_catalog\CatalogPresenter;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Builds the home page from the pashmina theme's single-directory components.
  *
  * Interim: copy lives here as translatable strings until the home page gets an
- * editable content model, and the collection cards will come from Commerce
- * products once the catalogue exists (Phase 2a).
+ * editable content model. Collection cards keep their tier copy but take
+ * price, link and image from the cheapest available piece in each tier.
  */
 final class HomeController extends ControllerBase {
 
   public function __construct(
     private readonly ThemeExtensionList $themeList,
     private readonly FileUrlGeneratorInterface $fileUrlGenerator,
+    private readonly CatalogPresenter $presenter,
   ) {}
 
   /**
@@ -30,6 +33,7 @@ final class HomeController extends ControllerBase {
     return new static(
       $container->get('extension.list.theme'),
       $container->get('file_url_generator'),
+      $container->get('pashmina_catalog.presenter'),
     );
   }
 
@@ -42,8 +46,10 @@ final class HomeController extends ControllerBase {
   public function __invoke(): array {
     $logo = $this->themeAsset('images/logo.jpg');
     $logo_small = $this->themeAsset('images/logo-256.jpg');
+    $cache = new CacheableMetadata();
+    $live_cards = $this->presenter->tierCards($cache);
 
-    return [
+    $build = [
       'hero' => $this->component('hero', [
         'eyebrow' => $this->t('Kashmir ✦ Government GI Certified'),
         'title_line1' => $this->t('The Pashmina'),
@@ -86,8 +92,9 @@ final class HomeController extends ControllerBase {
         'title_em' => $this->t('Luxury'),
         'intro' => $this->t('From a first stole to an heirloom worked by hand over months — each piece GI-verified.'),
         'hint' => $this->t('Scroll to explore'),
-        'cards' => [
+        'cards' => $this->withLiveData($live_cards, [
           [
+            'tier_key' => 'Entry',
             'index' => 'I',
             'tier' => $this->t('Entry'),
             'name' => $this->t('Pure Pashmina Stoles'),
@@ -98,6 +105,7 @@ final class HomeController extends ControllerBase {
             'placeholder_label' => $this->t('Stole photo'),
           ],
           [
+            'tier_key' => 'Signature',
             'index' => 'II',
             'tier' => $this->t('Signature'),
             'name' => $this->t('GI-Tagged Shawls'),
@@ -111,6 +119,7 @@ final class HomeController extends ControllerBase {
             'placeholder_label' => $this->t('Shawl photo'),
           ],
           [
+            'tier_key' => 'Heirloom',
             'index' => 'III',
             'tier' => $this->t('Heirloom'),
             'name' => $this->t('Sozni & Jamavar'),
@@ -120,7 +129,7 @@ final class HomeController extends ControllerBase {
             'placeholder' => 'heirloom',
             'placeholder_label' => $this->t('Embroidered photo'),
           ],
-        ],
+        ]),
         'end_text' => $this->t('Every piece arrives with its GI label and a QR code you can verify.'),
         'end_cta' => ['label' => $this->t('Verify Provenance'), 'url' => '#gi'],
       ]),
@@ -196,6 +205,27 @@ final class HomeController extends ControllerBase {
         ],
       ],
     ];
+    $cache->applyTo($build);
+    return $build;
+  }
+
+  /**
+   * Overlays live price, link and image onto the static tier cards.
+   *
+   * @param array<string, array<string, string>> $live
+   *   Live data keyed by tier name, from CatalogPresenter::tierCards().
+   * @param list<array<string, mixed>> $cards
+   *   Static tier cards; each carries a 'tier_key' matching a tier name.
+   *
+   * @return list<array<string, mixed>>
+   *   Cards ready for the collection component.
+   */
+  private function withLiveData(array $live, array $cards): array {
+    foreach ($cards as &$card) {
+      $card = ($live[$card['tier_key']] ?? []) + $card;
+      unset($card['tier_key']);
+    }
+    return $cards;
   }
 
   /**
