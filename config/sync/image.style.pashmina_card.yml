@@ -1,0 +1,21 @@
+uuid: e04e721f-bb76-4987-8ff7-ced7289276f7
+langcode: en
+status: true
+dependencies: {  }
+name: pashmina_card
+label: 'Pashmina card (800×1000, WebP)'
+effects:
+  9a84ddf4-f94d-46cf-9388-d16b2a70b094:
+    uuid: 9a84ddf4-f94d-46cf-9388-d16b2a70b094
+    id: image_scale_and_crop
+    weight: 0
+    data:
+      width: 800
+      height: 1000
+      anchor: center-center
+  4c16ea95-66f7-43b0-a076-6c2e639b5ea5:
+    uuid: 4c16ea95-66f7-43b0-a076-6c2e639b5ea5
+    id: image_convert
+    weight: 1
+    data:
+      extension: webp

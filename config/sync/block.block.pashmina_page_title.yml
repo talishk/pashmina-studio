@@ -23,4 +23,7 @@ visibility:
   request_path:
     id: request_path
     negate: true
-    pages: '<front>'
+    pages: |-
+      <front>
+      /product/*
+      /p/*

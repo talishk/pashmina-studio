@@ -1,0 +1,21 @@
+uuid: 547ae9fe-f335-4dc2-9ffa-100e119a15fb
+langcode: en
+status: true
+dependencies: {  }
+name: pashmina_gallery
+label: 'Pashmina gallery (1600w, WebP)'
+effects:
+  0d29a9eb-f95f-4c6b-85a0-d1e5809c37dc:
+    uuid: 0d29a9eb-f95f-4c6b-85a0-d1e5809c37dc
+    id: image_scale
+    weight: 0
+    data:
+      width: 1600
+      height: null
+      upscale: false
+  f9d355c8-b6cc-41ff-baea-e63f5b5f2c57:
+    uuid: f9d355c8-b6cc-41ff-baea-e63f5b5f2c57
+    id: image_convert
+    weight: 1
+    data:
+      extension: webp
